@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    border: 1px solid #ccc;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 500;
+    color: #ff6b3d;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links li {
+    cursor: pointer;
+    font-size: 12px;
+}
+
+
+.btn, .btn-outline, .btn-orange {
+    padding: 8px 15px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn { background: #eee; }
+.btn-outline { border: 1px solid #999; background: white; }
+.btn-orange { background: #ff6b3d; color: white; }
+
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+}
+
+.hero-text {
+    width: 50%;
+}
+
+.hero-text h1 {
+    font-size: 40px;
+    line-height: 1.3;
+}
+
+.orange {
+    color: #ff6b3d;
+}
+
+.hero-text p {
+    margin-top: 20px;
+    color: #555;
+}
+
+.hero-img img {
+    width: 480px;
+    border-radius: 10px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 20px;
+    border-top: 1px solid #ccc;
+}
+
+.stat-box {
+    text-align: center;
+}
+
+.stat-box h2 {
+    color: #ff6b3d;
+    font-size: 24px;
+}
